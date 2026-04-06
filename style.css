@@ -532,11 +532,10 @@ body.menu-open {
 }
 
 .footer__top {
-  display: grid;
-  grid-template-columns: 1.1fr 0.8fr 1.2fr;
-  gap: 28px;
-  align-items: start;
-  margin-bottom: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 15px;
 }
 
 .footer__title {
@@ -926,44 +925,44 @@ body.has-sticky-bar {
   margin-bottom: 26px;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
-.plinko-info-table {
-  min-width: 700px;
-}
-
+/* TABLE */
 .plinko-info-table {
   width: 100%;
-  min-width: 1100px;
+  min-width: 700px;
   border-collapse: collapse;
-  background: #dcdcdc;
-  color: #000;
-  table-layout: auto;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
 }
 
+/* CELLS */
 .plinko-info-table th,
 .plinko-info-table td {
   text-align: left;
-  padding: 18px 16px;
-  font-size: 16px;
-  line-height: 1.35;
+  padding: 16px 14px;
+  font-size: 15px;
+  line-height: 1.4;
   vertical-align: top;
-  border: 1px solid #cfcfcf;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+/* HEADER */
 .plinko-info-table th {
-  background: #5669ff;
+  background: rgba(255, 255, 255, 0.08);
   font-weight: 600;
   white-space: nowrap;
 }
 
-.plinko-info-table tbody tr:nth-child(even) {
-  background: #7689ef;
+/* ROWS */
+.plinko-info-table tbody tr {
+  background: transparent;
 }
 
-.plinko-info-table tbody tr:nth-child(odd) {
-  background: #5669ff;
+/* HOVER */
+.plinko-info-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
 }
 .plinko-links-box {
   max-width: 420px;
@@ -1306,8 +1305,10 @@ body.has-sticky-bar {
   border-radius: 8px;
 }
 
-.plinko-step__image:hover {
-  transform: scale(1.1);
+@media (hover: hover) and (pointer: fine) {
+  .plinko-step__image:hover {
+    transform: scale(1.1);
+  }
 }
 
 /* MOBILE */
